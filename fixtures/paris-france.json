@@ -1,0 +1,40 @@
+{
+  "destination": "Paris, France",
+  "hotels": [
+    {
+      "name": "Angleterre Hotel",
+      "propertyUrl": "https://www.booking.com/hotel/fr/angleterre-paris.html",
+      "price": { "amount": 134.67, "currency": "USD" },
+      "rating": { "score": 7.9, "stars": 1 },
+      "location": "18th arr., Paris"
+    },
+    {
+      "name": "Hôtel Des Arts-Bastille",
+      "propertyUrl": "https://www.booking.com/hotel/fr/hotel-des-arts-bastille.html",
+      "price": { "amount": 229.88, "currency": "USD" },
+      "rating": { "score": 8.2, "stars": 3 },
+      "location": "11th arr., Paris"
+    },
+    {
+      "name": "Pullman Paris Tour Eiffel",
+      "propertyUrl": "https://www.booking.com/hotel/fr/tour-eiffel.html",
+      "price": { "amount": 669.4, "currency": "USD" },
+      "rating": { "score": 8.1, "stars": 4 },
+      "location": "15th arr., Paris"
+    },
+    {
+      "name": "Hotel L de Lutece - Notre-Dame",
+      "propertyUrl": "https://www.booking.com/hotel/fr/de-lutece.html",
+      "price": { "amount": 521.27, "currency": "USD" },
+      "rating": { "score": 8.9, "stars": 4 },
+      "location": "4th arr., Paris"
+    },
+    {
+      "name": "Hôtel de Banville",
+      "propertyUrl": "https://www.booking.com/hotel/fr/hoteldebanvilleparis.html",
+      "price": { "amount": 271.02, "currency": "USD" },
+      "rating": { "score": 8.6, "stars": 4 },
+      "location": "17th arr., Paris"
+    }
+  ]
+}

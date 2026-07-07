@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+
+# Local generated workflow state
+.booking-cli/
+
+# Local/vendored experiment dependencies
+.deps/
+
+# Generated research captures and probe reports
+reports/

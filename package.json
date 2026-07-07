@@ -1,0 +1,18 @@
+{
+  "name": "booking-cli",
+  "version": "0.1.0",
+  "description": "CLI for finding Booking.com hotel pages and returning a booking-form URL.",
+  "type": "module",
+  "bin": {
+    "booking-cli": "./bin/booking-cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/booking-cli.js",
+    "check": "node --check ./bin/booking-cli.js && node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
